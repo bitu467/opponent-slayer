@@ -1,15 +1,26 @@
 # Opponent Slayer (Survival Shooter)
 
+<div align="center">
+
+![Game Status](https://img.shields.io/badge/Status-Playable-success?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+
+### 🚀 [PLAY NOW](https://bitu467.github.io/opponent-slayer/) 🚀
+
 A fast-paced browser-based survival shooter game built with vanilla JavaScript and HTML5 Canvas.
+
+</div>
 
 ## 🎮 How to Play
 
 Survive as long as you can by shooting the incoming enemies!
 
 ### Controls
-- **Move:** `W`, `A`, `S`, `D` or `Arrow Keys`
-- **Aim:** Mouse Cursor
-- **Shoot:** `Spacebar` or `Left Mouse Click`
+| Action | Key / Input |
+| :--- | :--- |
+| **Move** | `W`, `A`, `S`, `D` or `Arrow Keys` |
+| **Aim** | Mouse Cursor |
+| **Shoot** | `Spacebar` or `Left Mouse Click` |
 
 ## 🌟 Features
 
